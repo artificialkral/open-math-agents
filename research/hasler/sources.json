@@ -1,0 +1,1686 @@
+{
+  "checkpoint_time": "2026-11-28T23:20:09+01:00",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "modules": {
+    "HaslerAdjacentOmissions": {
+      "sha256": "bb119737636cbe186ece9930670c3f9abbf7e6d2ef8ca50bbd2479f12eb149c3",
+      "imports": [
+        "HaslerComplementAllIndices"
+      ]
+    },
+    "HaslerAntiPolynomial": {
+      "sha256": "ad5aa04d6be4288a901d8d07dfebfc3eba8dac40de87a2df95d17caa31121783",
+      "imports": [
+        "HaslerResultantHeight"
+      ]
+    },
+    "HaslerAurifeuilleIndex": {
+      "sha256": "299515f86a4aee3d3eb38913695e9f27321e0f11b75ee52d32f1b0c72b0a569b",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerAurifeuilleOrder": {
+      "sha256": "78f5fe6b4207ea60f34b08961fc4de95ffd09139dfa38fd035483f7694c16510",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerAurifeuillean": {
+      "sha256": "7276c78b81183492da8253c60b9242de51d6b92616707413f0afbba87004f7e9",
+      "imports": [
+        "HaslerFermatBoundary"
+      ]
+    },
+    "HaslerBinaryCubic": {
+      "sha256": "fcd8d460ebd8773732e8b58a857f76d436a1e27817f6b08464632428002110d0",
+      "imports": [
+        "HaslerEisensteinCube"
+      ]
+    },
+    "HaslerChain": {
+      "sha256": "e7fd8e229cb8ef358d6922b63dd6cd2387de1236bf265811c90efb7bd9104867",
+      "imports": [
+        "HaslerFourLayers"
+      ]
+    },
+    "HaslerCofactor65537": {
+      "sha256": "36e23318d2950a54ec2c03ffe0f370dafd580143dbb770a53e80cc66e4724a17",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerCofactorResidues": {
+      "sha256": "983aff972bf8f4ea68f72cee58b4253733923d21d838bdb051364560003941e2",
+      "imports": [
+        "HaslerMissingBlocks"
+      ]
+    },
+    "HaslerComparablePredecessors": {
+      "sha256": "5674481df2958ee5337fbea381cebb070968855a845e49c1a0ab3915875cd363",
+      "imports": [
+        "HaslerChain"
+      ]
+    },
+    "HaslerComplementAllIndices": {
+      "sha256": "dd9459f7bce745dc3e8d0c57bcad1fb0a924f4b82aa11640286735d3b7440ab4",
+      "imports": [
+        "HaslerCofactorResidues"
+      ]
+    },
+    "HaslerComplementOrder": {
+      "sha256": "0cf2ed448d6443df0b88911b2b2ee14d97135daeee416038c7eb439889c9fb73",
+      "imports": [
+        "HaslerAurifeuilleOrder",
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerCompleteAttachment": {
+      "sha256": "35e5b7a85b9201f01c34490ee7cde185e6455919e6b0da83efd71cca5265c58e",
+      "imports": [
+        "HaslerFiniteTests"
+      ]
+    },
+    "HaslerConjugateFactor": {
+      "sha256": "4065cb4c009f722a0fe8c93d5d70afa779c278329e35ad651b4291a774210783",
+      "imports": [
+        "HaslerAurifeuilleOrder"
+      ]
+    },
+    "HaslerCriticalDyadicPrime": {
+      "sha256": "03fb05faa389a94c63d38ca9eea851e32628e5e81c8571879355bb967a897a9f",
+      "imports": [
+        "HaslerEvenValuationFive"
+      ]
+    },
+    "HaslerCriticalGCD": {
+      "sha256": "b78326731612d87beca902ed0b33d635560177708c953557586b03a81e1fe663",
+      "imports": [
+        "HaslerCriticalDyadicPrime"
+      ]
+    },
+    "HaslerCrossedFactors": {
+      "sha256": "ad6ffe40e568eb70da1567ea1aaf370c9e0ffe7ea2398e49fcb2f99a5cc626e5",
+      "imports": [
+        "HaslerRemainingH2"
+      ]
+    },
+    "HaslerCubeExclusion": {
+      "sha256": "95bd7925e24150f2f0724507c85a3439992d1caf1b9f2ba64c3b244c6bb6924f",
+      "imports": [
+        "HaslerCubicWitness",
+        "HaslerPositiveNorm",
+        "HaslerEisensteinMirror",
+        "HaslerBinaryCubic",
+        "HaslerInternalSubgroup"
+      ]
+    },
+    "HaslerCubeOddPart": {
+      "sha256": "7fd4cf709600954d2b83c3e6faab093014425038da4286c7f1cf987fb36e7f51",
+      "imports": [
+        "HaslerNoncubeWitness",
+        "HaslerPowerResidue",
+        "HaslerCubeExclusion"
+      ]
+    },
+    "HaslerCubicBoundary": {
+      "sha256": "06f4e1885982fc8d6875eb03a3b6207ebdeeaa0b43a353742a6192a886ddde88",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerCubicCover": {
+      "sha256": "6592fd3bdf46a90d902fe19ebb412b9c6291d74f23aa57a360642e00c913ee1c",
+      "imports": [
+        "HaslerInternalSubgroup"
+      ]
+    },
+    "HaslerCubicJacobi": {
+      "sha256": "676d8bc6fa71aefaf7371a135862725ad8e2b306fa359f9b336bc4017cdf717b",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerCubicPowerShape": {
+      "sha256": "3a18aed6ff690e71422dd7682bd0076cc74f5a4ef80cb0a4fcb2794987b919d5",
+      "imports": [
+        "HaslerSquareStrip"
+      ]
+    },
+    "HaslerCubicRootPrimePower": {
+      "sha256": "8a81c346bf4026533afe805ef4f63cd43a27b52230337de912d1398d3807395e",
+      "imports": [
+        "HaslerCubicPowerShape"
+      ]
+    },
+    "HaslerCubicWitness": {
+      "sha256": "e8ee84c1bc93cda3770403719ce72c47e98f6678ea0ce92e9e4bc025f93d3e34",
+      "imports": [
+        "HaslerEisensteinJacobi",
+        "HaslerEisensteinTransfer"
+      ]
+    },
+    "HaslerCyclotomicCut": {
+      "sha256": "b68bf51b8ac850568eea61d35ada67c47a392da790e036c17b5bf717e736f3b5",
+      "imports": [
+        "HaslerAurifeuilleOrder"
+      ]
+    },
+    "HaslerDiagonalCofactor": {
+      "sha256": "483ff8ae43b8168a7fbc3bbfc3adb2817ec4d110c72329c2b79755ef11ad2a9e",
+      "imports": [
+        "HaslerTowerCongruence",
+        "HaslerTerminalOddFactor"
+      ]
+    },
+    "HaslerDiagonalWitness": {
+      "sha256": "115d5307de8f34c6e3b7ee8017afa253c1a64eaaf1563b6ccde5c5deeca04d25",
+      "imports": [
+        "HaslerDiagonalCofactor",
+        "HaslerMissingBlocks"
+      ]
+    },
+    "HaslerDoubleOmission": {
+      "sha256": "96c828ece3df7ecad80699edc28336e242f783622d08f2fc75cd8dcd69dacae6",
+      "imports": [
+        "HaslerFermatBoundary"
+      ]
+    },
+    "HaslerDoubleResultant": {
+      "sha256": "bdea076860b2e600f7e6c2785b4db1954ff860cc4aebd42c9772c055aaaa247d",
+      "imports": [
+        "HaslerAdjacentOmissions"
+      ]
+    },
+    "HaslerDyadicGrowth": {
+      "sha256": "950090ace2a425b482cc1970a06e2dd28f2e913fbe80af10b0407fdd28032923",
+      "imports": [
+        "HaslerLayerRootNorm",
+        "HaslerFermatQuadraticLayers"
+      ]
+    },
+    "HaslerDyadicIrreducible": {
+      "sha256": "88916fcc221935453cbe9da6f5b99e0dbe59f837139776a8e6fcc350199cfae3",
+      "imports": [
+        "HaslerLayerPolynomial"
+      ]
+    },
+    "HaslerDyadicRootWindow": {
+      "sha256": "bde6bea4df2ba7dee79f2c1a2d5a97de46c92597f0a83b579098510854ae6429",
+      "imports": [
+        "HaslerPrimeSuccessorWindow"
+      ]
+    },
+    "HaslerDyadicSquareClass": {
+      "sha256": "9d0b0338403377fcd544e2b5668dc6fb807b046d0615280c6cb787ec97dcee50",
+      "imports": [
+        "HaslerInternalPell"
+      ]
+    },
+    "HaslerECPP": {
+      "sha256": "3c2fc2cdb6fba69492f5bf16e8173a0bb5ab47f8937653c513c0ae372d6d03b8",
+      "imports": []
+    },
+    "HaslerECPPWitness": {
+      "sha256": "e26ef30df05ab8be94800a658b840addbb15a3f2ee5a9cdf86a6d52f669da197",
+      "imports": [
+        "HaslerECPP"
+      ]
+    },
+    "HaslerEisensteinCube": {
+      "sha256": "03402046a7c3e177e0a33cf5c819b7065578b608026be21cecd15f7593f97275",
+      "imports": []
+    },
+    "HaslerEisensteinJacobi": {
+      "sha256": "91b95e60b88a281ababfbaa05f8c522c2bede67aaf3d4bb6afbcdc5920b2e081",
+      "imports": [
+        "HaslerCubicJacobi",
+        "HaslerEisensteinPrime"
+      ]
+    },
+    "HaslerEisensteinMirror": {
+      "sha256": "524d8e28d915de2d0a7c99c4de2fd1108d85d91bce848bc6a2cc4555d44fec51",
+      "imports": [
+        "HaslerEisensteinCube"
+      ]
+    },
+    "HaslerEisensteinPrime": {
+      "sha256": "1c693afd27ff2d81aed0b66d037b0d6e528e37e5351aee07baaf476d7f6b20fe",
+      "imports": [
+        "HaslerCubicJacobi"
+      ]
+    },
+    "HaslerEisensteinResidues": {
+      "sha256": "9889e7b945e68e271a600e84a71fa3e9e0600adb3db08f7000dec4a3555e002d",
+      "imports": [
+        "HaslerBinaryCubic",
+        "HaslerCubicWitness"
+      ]
+    },
+    "HaslerEisensteinTransfer": {
+      "sha256": "bdd3655ae05047a16c64d194e3dc77bd274ff94353531d04689a0ab7fabd03d2",
+      "imports": []
+    },
+    "HaslerEmptySurplus": {
+      "sha256": "af31e5dd50f94422eae8a0bee378d5546875ec77fc66d94bb7fdb71c2328082b",
+      "imports": [
+        "HaslerLowerSurplus"
+      ]
+    },
+    "HaslerEvenValuationFive": {
+      "sha256": "c9d394cf53a12586162dea3e068a291f507c588edd00651d9c66bb7a5de554b1",
+      "imports": [
+        "HaslerSquareReciprocity"
+      ]
+    },
+    "HaslerF11Base": {
+      "sha256": "2826d7f8af6ed894da15c9c232d87d8c6c53fb0e7d716013ffd8b6536db9030d",
+      "imports": [
+        "HaslerECPP"
+      ]
+    },
+    "HaslerF11Small": {
+      "sha256": "2acb4149690a0dc65d0323010d88202f438a2d8e850168b7efdeac90a89d2393",
+      "imports": []
+    },
+    "HaslerF11Steps00": {
+      "sha256": "bd4ee3e84c31e586da71f09211cde48fc09e592f350a256d0717be6c65e0a935",
+      "imports": [
+        "HaslerECPPWitness"
+      ]
+    },
+    "HaslerF11Steps01": {
+      "sha256": "940c10fa19cde662dc42c9b9b8320b495e856d2db781784a956cc9ae44f2fdfb",
+      "imports": [
+        "HaslerECPPWitness"
+      ]
+    },
+    "HaslerF11Steps02": {
+      "sha256": "88bcf4e8def94e6393465449b20db092dd0417cd50c95d1de246c33b60b0c277",
+      "imports": [
+        "HaslerECPPWitness"
+      ]
+    },
+    "HaslerF11Steps03": {
+      "sha256": "dad7e2adc00c2eb8af40eeae1b0deacd17b768e6c2ec6a98f282bef512142c7e",
+      "imports": [
+        "HaslerECPPWitness"
+      ]
+    },
+    "HaslerF11Steps04": {
+      "sha256": "5d0e9567c5d4e2b2cd9233cf314fa63f11677794b816c31607cb5462d904b017",
+      "imports": [
+        "HaslerECPPWitness"
+      ]
+    },
+    "HaslerF11Steps05": {
+      "sha256": "bb274804ac3ade71a1b1393274df1f4557817ffddc65c737e10a727ed4e7361b",
+      "imports": [
+        "HaslerECPPWitness"
+      ]
+    },
+    "HaslerF11Steps06": {
+      "sha256": "b4f1a91f8e409a6d9917b3ecb98ca7fc573588996ed066f798dd9054a2373af6",
+      "imports": [
+        "HaslerECPPWitness"
+      ]
+    },
+    "HaslerF11Steps07": {
+      "sha256": "e82284f8b688b6aaec23f0bdd67cd279c3f8b3d2b0f62ab5b0fa1d63ef0fed15",
+      "imports": [
+        "HaslerECPPWitness"
+      ]
+    },
+    "HaslerF11Steps08": {
+      "sha256": "7598c3eb4a22cd3ebc49b8cb9627e88748e7129be9379dd37fbeb55fc517a458",
+      "imports": [
+        "HaslerECPPWitness"
+      ]
+    },
+    "HaslerFermatBoundary": {
+      "sha256": "00d84d26078902fbdda1c4b8e361e70806a15d92771187577d6e7fab263661ef",
+      "imports": [
+        "HaslerFermatOrderLayer"
+      ]
+    },
+    "HaslerFermatClassification": {
+      "sha256": "8ebb3cf2d2d47228edf731ebbd2f24db698de1393dd356842498a612b55a9769",
+      "imports": [
+        "HaslerFermatSuccessor",
+        "HaslerShiftedFermat",
+        "HaslerRemainingH2"
+      ]
+    },
+    "HaslerFermatComplementCount": {
+      "sha256": "f703dae43a6492c7e40a97260d74d3989a41749919a16b924f6e02a91865630e",
+      "imports": [
+        "HaslerReciprocalPair",
+        "HaslerSemiprimeTop",
+        "HaslerFermatWitnesses"
+      ]
+    },
+    "HaslerFermatEleven": {
+      "sha256": "11f4a1a64ceb4d821a30ea7026e013079ff5f0232090f2aa501c6aa12b75645a",
+      "imports": [
+        "HaslerF11Base",
+        "HaslerF11Small",
+        "HaslerF11Steps00",
+        "HaslerF11Steps01",
+        "HaslerF11Steps02",
+        "HaslerF11Steps03",
+        "HaslerF11Steps04",
+        "HaslerF11Steps05",
+        "HaslerF11Steps06",
+        "HaslerF11Steps07",
+        "HaslerF11Steps08"
+      ]
+    },
+    "HaslerFermatGap401": {
+      "sha256": "d38b56fef74f88b99a320a183f1562a3be850b20b42b5568c756201abacc67b5",
+      "imports": [
+        "HaslerCyclotomicCut",
+        "HaslerFiniteSieveLimit",
+        "HaslerQuadraticIndependence"
+      ]
+    },
+    "HaslerFermatGuardPlan": {
+      "sha256": "ecae78a6187e3093a7c24118934159bacf7129f9bc14e796daf0968e6609d682",
+      "imports": [
+        "HaslerGuardedDivisors",
+        "HaslerFermatSuccessorData"
+      ]
+    },
+    "HaslerFermatLastBlock0": {
+      "sha256": "c3adeda0d2055d58052be03623291337039cd8a3350c625034f582e28b04314b",
+      "imports": [
+        "HaslerFermatLastPlan"
+      ]
+    },
+    "HaslerFermatLastBlock1": {
+      "sha256": "31d17aa8f1b5a4b0a1c0561b00c06d9e4dc92584e7dd9dc54e237615fbc34bfd",
+      "imports": [
+        "HaslerFermatLastPlan"
+      ]
+    },
+    "HaslerFermatLastBlock2": {
+      "sha256": "44bd150f7ebf6d070ba55f0d11a8369783f101491da6ce32317b67f2594f327a",
+      "imports": [
+        "HaslerFermatLastPlan"
+      ]
+    },
+    "HaslerFermatLastBlock3": {
+      "sha256": "7f951ea1ab355126617a62fefe8a1315052db8141bcfba2167de41f65b83af50",
+      "imports": [
+        "HaslerFermatLastPlan"
+      ]
+    },
+    "HaslerFermatLastBlock4": {
+      "sha256": "fce67800810bd30eed6142ae5d5f4b811096a61bc63f2d7bd1c00dd8e023e8ec",
+      "imports": [
+        "HaslerFermatLastPlan"
+      ]
+    },
+    "HaslerFermatLastBlock5": {
+      "sha256": "a02ced5984d9f57bf39fe3109761f9c8fbc591645aee3bd3f8bd3c589a487778",
+      "imports": [
+        "HaslerFermatLastPlan"
+      ]
+    },
+    "HaslerFermatLastBlock6": {
+      "sha256": "84367dd24f1815f482c806ea3b4edab274b5c060eb53c540ab101a39a184a533",
+      "imports": [
+        "HaslerFermatLastPlan"
+      ]
+    },
+    "HaslerFermatLastBlock7": {
+      "sha256": "c1bfad577579cd792d8f436e8a47fe905c77906d16f6d080f0e8bcf36cdb1ac7",
+      "imports": [
+        "HaslerFermatLastPlan"
+      ]
+    },
+    "HaslerFermatLastPlan": {
+      "sha256": "fea351357750d44222296c55bae8fff66e33158c23f2af1f869a4ddb62fdf960",
+      "imports": [
+        "HaslerScaledDivisors",
+        "HaslerFermatSuccessorData"
+      ]
+    },
+    "HaslerFermatLinearGap": {
+      "sha256": "cca5a7e7a0cb265491ecece7682a353e351bae49704e1471ccc371c9c9f0eaa0",
+      "imports": [
+        "HaslerFermatOrderLayer",
+        "HaslerMergedLadder"
+      ]
+    },
+    "HaslerFermatNine": {
+      "sha256": "69f87fd8b708c079d0bdf2ca3424a05930c14b4b763fd4752585ea74bfbd5414",
+      "imports": []
+    },
+    "HaslerFermatOrderLayer": {
+      "sha256": "25a0c5ee60040890d80152798f5b5e3351e2ddb3e1971a3ea5ec9b6dfdaf6e8e",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerFermatQuadraticLayers": {
+      "sha256": "6282e6e13826efe3e536ecbe3ec36ca221908937e6a9835fd00cf37e0bc7f6ac",
+      "imports": [
+        "HaslerFermatLinearGap"
+      ]
+    },
+    "HaslerFermatSelection29": {
+      "sha256": "f9f2a80ac2718192b1f043bf63f56d4c3dacf71fd545956c6c5c4617395566ee",
+      "imports": [
+        "HaslerNeighborOrderWitness"
+      ]
+    },
+    "HaslerFermatSubset": {
+      "sha256": "a47e004147920a4eafcfe369c935e3ce05d2fa2ed1b09eb41fd7529476b0a278",
+      "imports": [
+        "HaslerDyadicIrreducible",
+        "HaslerUnitCircle"
+      ]
+    },
+    "HaslerFermatSubsetOrder": {
+      "sha256": "515a5dd45f90f1b1bf7748a5777509eb7f27515b5d470bdfc543e8172177b85b",
+      "imports": [
+        "HaslerFermatSubset",
+        "HaslerAntiPolynomial"
+      ]
+    },
+    "HaslerFermatSubsetPeriod": {
+      "sha256": "b7a2af6d49bf06a0795a0ea4a98869b5025628793b6ccb4d28b635c16f80f590",
+      "imports": [
+        "HaslerWholeSuccessor",
+        "HaslerFermatBoundary",
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerFermatSuccessor": {
+      "sha256": "f96f3aeed2e99204a7abeb6bf9d3919801d28f6ed017ca177f7464a8e9bfbcf1",
+      "imports": [
+        "HaslerMinimalComplement"
+      ]
+    },
+    "HaslerFermatSuccessorData": {
+      "sha256": "3ce973f03feca9cb8b2ee0153827850e543262e7b057836bec3b6c65b7693fe9",
+      "imports": [
+        "HaslerFermatSuccessorSieve"
+      ]
+    },
+    "HaslerFermatSuccessorLevel13": {
+      "sha256": "0ab5b2492589bf747e42fe7939b717c0c10ede2f40d22af4e8c772fb476a2b0b",
+      "imports": [
+        "HaslerFermatSuccessorData"
+      ]
+    },
+    "HaslerFermatSuccessorLevel14": {
+      "sha256": "4d81bbd8d1b1fa849c1b969ab5dd3586d2c0697b70995ba773d7437d9df85ed2",
+      "imports": [
+        "HaslerFermatGuardPlan"
+      ]
+    },
+    "HaslerFermatSuccessorLevel15": {
+      "sha256": "43f6797eabe1b57b177d1fd621891480d5a909ef1e2bda8170862af86c3ad2e8",
+      "imports": [
+        "HaslerFermatGuardPlan"
+      ]
+    },
+    "HaslerFermatSuccessorLevel16": {
+      "sha256": "b9bae1877f73db4b7e256824c68aef72f9a7a8254639d45022b30f2bf26cb818",
+      "imports": [
+        "HaslerFermatLastBlock0",
+        "HaslerFermatLastBlock1",
+        "HaslerFermatLastBlock2",
+        "HaslerFermatLastBlock3",
+        "HaslerFermatLastBlock4",
+        "HaslerFermatLastBlock5",
+        "HaslerFermatLastBlock6",
+        "HaslerFermatLastBlock7"
+      ]
+    },
+    "HaslerFermatSuccessorSieve": {
+      "sha256": "917aaa6b51edbd86479eeeac126a2a7eaf53e81c984ca0e2b0ae93b55f01e2fe",
+      "imports": [
+        "HaslerSixCofactor",
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerFermatSuccessors": {
+      "sha256": "a1c1edb80a5dc93f6eb3b29209757c425f6e9e1395ff9aace9974fb469788cec",
+      "imports": [
+        "HaslerFermatSuccessorData",
+        "HaslerFiveLayers"
+      ]
+    },
+    "HaslerFermatTen": {
+      "sha256": "9b40a97db70a2045226cc315e8c09100f195d17da251a23e0c1d188bdccd9a1b",
+      "imports": []
+    },
+    "HaslerFermatWindow": {
+      "sha256": "25b9206dc79762efa28e97aba1cbf3b131ce25538f57986f3cbf86fe8c42c29d",
+      "imports": [
+        "HaslerSemiprimeTop"
+      ]
+    },
+    "HaslerFermatWitnesses": {
+      "sha256": "29222ce87ab2cf1a9b20ea7cb6b6a6d62ad30b583524d80f675984b0e2edbc90",
+      "imports": [
+        "HaslerFermatSuccessors",
+        "HaslerFermatSuccessorLevel13"
+      ]
+    },
+    "HaslerFiniteSieveLimit": {
+      "sha256": "d5e19562945dd3e67dd6126c3494fbdc22b606f2a95587b19288e8520cceeb4a",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerFiniteTests": {
+      "sha256": "3897f246b20e934b3a105d844d9d885de9f251f185508a818399ef11759fa667",
+      "imports": [
+        "HaslerLayerDescent"
+      ]
+    },
+    "HaslerFiveLayers": {
+      "sha256": "2734096d01082cdb5fd672794b42f978a24469f728016b6bf8276b66382c0156",
+      "imports": [
+        "HaslerTwelfthCore",
+        "HaslerFivePartial"
+      ]
+    },
+    "HaslerFiveLucas": {
+      "sha256": "56b7585b4adc2a682c3676c768ceab2d366d7692d06d2646422990f938b7fbd1",
+      "imports": []
+    },
+    "HaslerFivePartial": {
+      "sha256": "d80c4cde03a12d27b5d3ca13cdb90c6f97f74080b43cdb2dd552c92c27545d73",
+      "imports": [
+        "HaslerFiveLucas",
+        "HaslerSixCofactor",
+        "HaslerLayerDescent",
+        "HaslerLowerSurplus"
+      ]
+    },
+    "HaslerFourLayers": {
+      "sha256": "539d966f15c2104d8dda38ed83215dd055e6d2e5e2ea44d37ce86e50fdce034e",
+      "imports": [
+        "HaslerLayerSupport"
+      ]
+    },
+    "HaslerFourResidualLayers": {
+      "sha256": "7ab44de9f933dcac00ad6b7e8b73bb857dfee3d910ed2b3623f8385d6e2dd3e5",
+      "imports": [
+        "HaslerFermatWitnesses",
+        "HaslerFermatSuccessorLevel14",
+        "HaslerFermatSuccessorLevel15",
+        "HaslerFermatSuccessorLevel16"
+      ]
+    },
+    "HaslerFourSquareClasses": {
+      "sha256": "4373a4b98dc1f9678fce4a157f45ae1952cadfe00fc70f77fe82c7cb60d3eb76",
+      "imports": [
+        "HaslerNegativePell",
+        "HaslerInternalPell"
+      ]
+    },
+    "HaslerGaussianGrid": {
+      "sha256": "707e79047919251f43e4814849c34f53c1ffa6848c5c0d9d515ac0a1ddccf0fa",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerGuardedDivisors": {
+      "sha256": "e8d7b6577699b94a517ce0ce4b37fca85922a58d020b7ec4716bd4bd07441b97",
+      "imports": [
+        "HaslerFermatSuccessorSieve"
+      ]
+    },
+    "HaslerH1MersenneCore": {
+      "sha256": "e9d5ae411361476fe41782ceb699a8381f861aba266d2f9cc742cb9ae1b24d7e",
+      "imports": [
+        "HaslerH1RootCofactor"
+      ]
+    },
+    "HaslerH1MersenneOrders": {
+      "sha256": "fa22823aac242e5a5642b24ee0088480dfe76651b3288829f77e23b23059de1c",
+      "imports": [
+        "HaslerH1RootCofactor"
+      ]
+    },
+    "HaslerH1OddExtension": {
+      "sha256": "86016959d2697a04f798b16e2b7094e25671e825ee1b05d78dbe461642855a1d",
+      "imports": [
+        "HaslerH1MersenneCore"
+      ]
+    },
+    "HaslerH1ReducedCharacters": {
+      "sha256": "a6be9b444bb7d457c78769d45ab1436cc804c706c5f99554dfa523774fa35ff2",
+      "imports": [
+        "HaslerReducedIndexBound"
+      ]
+    },
+    "HaslerH1RootCofactor": {
+      "sha256": "e1701defc52cf0b23f0e5316635834a438b635e50b5afeb7d845d96c2beb3f06",
+      "imports": [
+        "HaslerH1RootDescent"
+      ]
+    },
+    "HaslerH1RootDescent": {
+      "sha256": "60ec13a0de94b7138fee47b2f5399b8e73fdf037ab489827455d713ace1596e5",
+      "imports": [
+        "HaslerTwoPeriodsSmall"
+      ]
+    },
+    "HaslerH1SevenOrders": {
+      "sha256": "9318e269e01df8d9edd82e224763815cb0e8ed75241ef9bfa90698d54cd30bbd",
+      "imports": [
+        "HaslerH1RootCofactor"
+      ]
+    },
+    "HaslerH1ThreeLayerObstruction": {
+      "sha256": "3b60bde9b039fd530a646a7d87a642e25afb3549ccf2f57bb7f3b1cf652bfab0",
+      "imports": [
+        "HaslerH1ReducedCharacters",
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerH2OrbitCompletion": {
+      "sha256": "ceff909207b97ee88c790a2789413678d6d092d7fa61c6072d4c2b2783b1ceff",
+      "imports": [
+        "HaslerH2OrbitExclusion"
+      ]
+    },
+    "HaslerH2OrbitExclusion": {
+      "sha256": "cdbe664ca057c2fbe2cbd27dd78751adb939ef5d0ed7b493a9ec25834455a8cd",
+      "imports": [
+        "HaslerOrderCases",
+        "HaslerCofactor65537",
+        "HaslerMergedLadder"
+      ]
+    },
+    "HaslerHalfBlockSuccessor": {
+      "sha256": "b7a8dd8f9f72d999235994adfc8bce2ec25abeb31965fb2d41922bec8abec248",
+      "imports": [
+        "HaslerCofactorResidues"
+      ]
+    },
+    "HaslerIndexLimit": {
+      "sha256": "0dfc3ab78f38e301b96dae34cf7e376efbbd6f5e41fac30f6e14452d2d8c97d7",
+      "imports": [
+        "HaslerFermatClassification"
+      ]
+    },
+    "HaslerInternalFrontier": {
+      "sha256": "0099d47a86d1a5c949728006945289e044d41fd58861a772b9f57b2b3e897a87",
+      "imports": [
+        "HaslerInternalTop",
+        "HaslerMergedLadder"
+      ]
+    },
+    "HaslerInternalPell": {
+      "sha256": "192609b0c127f87ea2fdeba7275a701fe539d64db0d61698f989fe62d0f100e8",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerInternalPolynomial": {
+      "sha256": "686cd52e30f5489f69c55845c89c61ef8c8762c6e74286b3108d7bca664b3a12",
+      "imports": [
+        "HaslerAntiPolynomial",
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerInternalRigidity": {
+      "sha256": "01e939876f74f879a175891839c5c0d8a8baa37f92915482fd53c0d7eb527d7b",
+      "imports": [
+        "HaslerInternalPolynomial"
+      ]
+    },
+    "HaslerInternalSubgroup": {
+      "sha256": "b0af732d34c78152856e19ef0bf3e08562b5d8ab4c821f8ec6ee396fe2b2c983",
+      "imports": [
+        "HaslerMergedLadder",
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerInternalTop": {
+      "sha256": "8fb34a9ec6f87573bb58adb3f058727696ad23923cacd4fa96cad86e7e736938",
+      "imports": [
+        "HaslerLocalWitness",
+        "HaslerWidthFour"
+      ]
+    },
+    "HaslerJointPeriod": {
+      "sha256": "79f2b714a4c6178b11e500af8c9cff1ff7aeeb55d0eb54e143b8d31b966bf476",
+      "imports": [
+        "HaslerMergedComplement",
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerLargePrimes": {
+      "sha256": "c473e353681f34695e94c81636b6c528a68d70ad6b269ee5c58435fcbcbcd650",
+      "imports": [
+        "HaslerRootSupport"
+      ]
+    },
+    "HaslerLayerCheck": {
+      "sha256": "a2e51bf87a8d96fb7d496f1998c32bde8014ad161788d18ee1119f654643b4ab",
+      "imports": [
+        "HaslerLayerSupport",
+        "HaslerFermatNine",
+        "HaslerFermatTen"
+      ]
+    },
+    "HaslerLayerDescent": {
+      "sha256": "78d59db02210b730b09e451895c4a1f07493cfadbb0181b3de463daf8ab8878f",
+      "imports": [
+        "HaslerRemainingH2",
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerLayerEleven": {
+      "sha256": "7fe21a7452bbdfed3f6c7176066bd700c4cf3be642c0c133d9b9e9c25a16b4f7",
+      "imports": [
+        "HaslerLayerCheck"
+      ]
+    },
+    "HaslerLayerGrowth": {
+      "sha256": "22ab0cfab34e2e50bbb4c09db7b7c5897dd97b3c4ac0babf2bbcc6bb791075eb",
+      "imports": [
+        "HaslerLocalOrderShape",
+        "HaslerLayerPolynomial"
+      ]
+    },
+    "HaslerLayerPolynomial": {
+      "sha256": "1b257debd5c69f2885cfd1ed8bd0807ea26ab876935bddbe3bed1532ef9cc6d7",
+      "imports": [
+        "HaslerUnitCircle",
+        "HaslerPolynomialBound",
+        "HaslerNonunitRoots"
+      ]
+    },
+    "HaslerLayerRootNorm": {
+      "sha256": "d1d21c47cf1749239db635edc1a8edb630567b60dfbb8ba6f149c02f66d19f20",
+      "imports": [
+        "HaslerLayerPolynomial",
+        "HaslerResultantHeight"
+      ]
+    },
+    "HaslerLayerSupport": {
+      "sha256": "6f00d269c99219263ad1be5190acfb6e70a5e0fd4d6651382d7f5f90035f5a93",
+      "imports": [
+        "HaslerLayerDescent",
+        "HaslerSixCofactor"
+      ]
+    },
+    "HaslerLocalOrderShape": {
+      "sha256": "74730f529acfcf3e392f6cc0a4409eee6305df7653abbb73126b61cf40b9eb88",
+      "imports": [
+        "HaslerFermatOrderLayer"
+      ]
+    },
+    "HaslerLocalWitness": {
+      "sha256": "e48846aa9ab650040147c597daeccff21125af72a39cb803e3ae39c896f14abe",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerLowerSurplus": {
+      "sha256": "8d337d4e481a9489f57339d5277e45a93950dc02a70536fc6da7e0739d76bf31",
+      "imports": [
+        "HaslerSemiprimeTop"
+      ]
+    },
+    "HaslerMergedComplement": {
+      "sha256": "0ad29c19c2657ef4210d80ddb0c85709913f4227ff88a3adff900433e6038439",
+      "imports": [
+        "HaslerMergedLadder"
+      ]
+    },
+    "HaslerMergedLadder": {
+      "sha256": "b3d46c0c9125d924710ab6d3abeb65bd6754a0b3361eb0a9ecc5a7af5139c516",
+      "imports": [
+        "HaslerQuadraticGap"
+      ]
+    },
+    "HaslerMinimalComplement": {
+      "sha256": "2cbbc7514433507f48fd4e96bda3ee07cc8b0cdf7213e5a0cf175323e3588083",
+      "imports": [
+        "HaslerFermatBoundary",
+        "HaslerMergedLadder"
+      ]
+    },
+    "HaslerMissingBlocks": {
+      "sha256": "919cfa16cca2b077104dbba7eefa4e00da569008c0ed6fd7d2b10018a7fc5ff8",
+      "imports": [
+        "HaslerMovingDivisor",
+        "HaslerAurifeuilleIndex"
+      ]
+    },
+    "HaslerMovingDivisor": {
+      "sha256": "a3231a8e612662264e1588d4637097d34ee87a9b8e686fe7b804a95956e6a782",
+      "imports": [
+        "HaslerAurifeuillean",
+        "HaslerTerminalOddFactor"
+      ]
+    },
+    "HaslerMutualOrder": {
+      "sha256": "5bad6f322474afed5e5d7d4ccee02ee51e9c1f42a4a434cb7c8b518fe8b96053",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerNegativePell": {
+      "sha256": "052f2bf66b994a7e9dff6afa86f2a4cb60f8438d1cd2001c6b56e343a0e23c04",
+      "imports": [
+        "HaslerDyadicSquareClass"
+      ]
+    },
+    "HaslerNeighborOrderWitness": {
+      "sha256": "7abbf9bb11b50475c0f6b7f0b6eb3c52f0497ef3e1a403f76049d61f4529b0e1",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerNoBoundedWitness": {
+      "sha256": "e8f4f14b636387f95c70d77b2129816afb1f4ea1ea2a8e3a0c5396319739849b",
+      "imports": [
+        "HaslerFiniteTests"
+      ]
+    },
+    "HaslerNoncubeWitness": {
+      "sha256": "8754cd3ade346602f9d3525e8f0974a0a31343c215c68a5a18752dacb1b8e549",
+      "imports": [
+        "HaslerEisensteinResidues"
+      ]
+    },
+    "HaslerNonunitRoots": {
+      "sha256": "b4fc3276aa1196ac8caadea581b9e28261a906c53d14d39ead5c936d126617a6",
+      "imports": []
+    },
+    "HaslerOcticSupplement": {
+      "sha256": "115e3827f70bdae137117b43ca11abf1a0dfaac66e4c4b4173fa291f38201687",
+      "imports": [
+        "HaslerGaussianGrid"
+      ]
+    },
+    "HaslerOddDescentBoundary": {
+      "sha256": "4d0f7b14bbc4741a450b8713b9e3f750dd44848ff5c193e4e1acf50045471035",
+      "imports": [
+        "HaslerChain"
+      ]
+    },
+    "HaslerOddOrderCountermodel": {
+      "sha256": "8cc0e7105bf66ad2826dd51af56e53f4cf0f7418c2abf3ea05b13692f82216fd",
+      "imports": [
+        "HaslerH1RootCofactor"
+      ]
+    },
+    "HaslerOddOrderTransfer": {
+      "sha256": "69164db690e69bff022711cbdf7a3bd94cc768d6cbbe33717d2f6c5e87de3cfd",
+      "imports": [
+        "HaslerCubeOddPart"
+      ]
+    },
+    "HaslerOddPartSieve": {
+      "sha256": "5f236f4e36c2f426abd6a1a177ce7b28e05656039b62e4dcad3879183a1bcf61",
+      "imports": [
+        "HaslerFermatSubsetPeriod",
+        "HaslerNoBoundedWitness"
+      ]
+    },
+    "HaslerOddPeriod": {
+      "sha256": "a6e284604379e8b0b7459bb79ab4ce4438a49b473cf897925a3994f36b5f109d",
+      "imports": [
+        "HaslerConjugateFactor",
+        "HaslerFermatOrderLayer",
+        "HaslerFermatBoundary",
+        "HaslerFiniteSieveLimit"
+      ]
+    },
+    "HaslerOmittedGCD": {
+      "sha256": "6ee242b689913fc0922544892a5d38939069db33a8f60baee941f16500fbab54",
+      "imports": [
+        "HaslerFermatLinearGap"
+      ]
+    },
+    "HaslerOrder4096Classification": {
+      "sha256": "e7e43cd32d4f4ae1a4178a85db233bb98e3cced32fbf884e7931a4e620606baa",
+      "imports": [
+        "HaslerOrder4096Row00",
+        "HaslerOrder4096Row01",
+        "HaslerOrder4096Row02",
+        "HaslerOrder4096Row03",
+        "HaslerOrder4096Row04",
+        "HaslerOrder4096Row05",
+        "HaslerOrder4096Row06",
+        "HaslerOrder4096Row07",
+        "HaslerOrder4096Row08",
+        "HaslerOrder4096Row09",
+        "HaslerOrder4096Row10",
+        "HaslerOrder4096Row11",
+        "HaslerOrder4096Row12",
+        "HaslerOrder4096Row13",
+        "HaslerOrder4096Row14",
+        "HaslerOrder4096Row15",
+        "HaslerOrder4096Row16",
+        "HaslerOrder4096Row17",
+        "HaslerOrder4096Row18",
+        "HaslerOrder4096Row19",
+        "HaslerOrder4096Row20",
+        "HaslerOrder4096Row21",
+        "HaslerOrder4096Row22",
+        "HaslerOrder4096Row23",
+        "HaslerOrder4096Row24",
+        "HaslerOrder4096Row25",
+        "HaslerOrder4096Row26",
+        "HaslerOrder4096Row27",
+        "HaslerOrder4096Row28",
+        "HaslerOrder4096Row29",
+        "HaslerOrder4096Row30",
+        "HaslerRemainingH2",
+        "HaslerH1MersenneOrders"
+      ]
+    },
+    "HaslerOrder4096Row00": {
+      "sha256": "01719c82ef55c4c9da311dbc3c732dd4867c0321a8e373a1d9107394bf892506",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row01": {
+      "sha256": "f4607f5e607de743e689e2ba704659a96711822bd8e9d789bae81ae92e3fee1d",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row02": {
+      "sha256": "8cd5391a32b1c69bc9519d688d0c4c138588abbdac2c9b4e7031b44b45e3803f",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row03": {
+      "sha256": "a075e9b9fc5a310c69928abc04a77f2b9c234c128a6b81c054c58d773273a4c9",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row04": {
+      "sha256": "9c48778b34fef5289cad82208603937190ac23a9c4619b754ad34b431aaaba24",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row05": {
+      "sha256": "0b6f2558ae9919a85ad95ac487bbb0ba7e0c946b58093a5cf3ebb969139cd8cc",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row06": {
+      "sha256": "56fe78b7d0c4551eb4587b0ac5a9a82cec53d317f9af934889c605893b3bfafc",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row07": {
+      "sha256": "80f1953931ef87ee667ec5fa3eabfd20ff477d8170b03b0583e27d90c7f3f46e",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row08": {
+      "sha256": "1c3b48825ed650401e0690fcc90c3bac8c4e4f7033f8643e7accf0ea361eb30d",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row09": {
+      "sha256": "27fbacdd6bb9155b0d740552ba88b0a481a8eac685de03dc65a07e3ffc7de99c",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row10": {
+      "sha256": "8c2bf22f001d2201d38e2aac38da319d74bde7d64434b7a429f9e2a195a9114c",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row11": {
+      "sha256": "e840fe9a841a8456cbf2e91a13b0149769acb6c96b3b7a3b5fbc26a3556022f3",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row12": {
+      "sha256": "fff547793f70ae9cf672225a6bc9da9f07d017fa3db89389058ebb13706b1675",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row13": {
+      "sha256": "929c64d69d718beadb428127484dad4bf8f19a2fc5d1384222e8ddf8ae5e2556",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row14": {
+      "sha256": "5a94d21b204ca2858fb011ad34aa69ccffdc8d5636f6423a3e675d348cd8254d",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row15": {
+      "sha256": "e2cb0fef479007099bfba781e675edcc370bf659f01e1d8dadebaf8079a6313c",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row16": {
+      "sha256": "431e2273ee602fb3d96c2f966f88b40368797cbdc6fd343e0cafbc550ca3b438",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row17": {
+      "sha256": "67c5e0147d47e49ac4b4ddc57c9df46e5b90cdc72f2b9bf272f3f19b0e8c5be5",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row18": {
+      "sha256": "0e8e5d6360e3073c0f20a384a07e84a39ad51f67e402bdc5ce2f4207eb7bbcc3",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row19": {
+      "sha256": "4184dd0590cdbcd16a42c352a02356c520d9bf1166214ceb9fba9d8f58682748",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row20": {
+      "sha256": "12d0101413e87c43457b67609e4cd0cd16e78267c2b8f67050177ae666c4cf92",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row21": {
+      "sha256": "dfc3cea60eb7ab457c430fea909b5b0fffccbd1dd90ede8be47afe9ea706d41a",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row22": {
+      "sha256": "6fff4e9b4d35bca17b66131da39da8ade51aaa46a564a274997ec9ab2fd541a3",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row23": {
+      "sha256": "e2474aa67d04d3c8e3356d4472431ec27d8058dce72894dc1575e5ef29c16b86",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row24": {
+      "sha256": "7863a4dd3eb9603e689857b51caf224ffb2364775c6327c66b6e94f7ab8f5fe4",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row25": {
+      "sha256": "7044efe956f81645569ad0f8fd936aee5c5f1f2cd4a93d2d877340b0281894b4",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row26": {
+      "sha256": "78409d67258ff296e4322f8795aafc80d75a2c7fea973ca265ae2220c5b142dd",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row27": {
+      "sha256": "1fdb35d1c81d03396526e97276d12bf9a6c7cc07feffe33b22dbeb3f26355bc3",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row28": {
+      "sha256": "f397cdc4270783b26709c68cc0530d41279bbb5d190b6aff87e20812cb5118a1",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row29": {
+      "sha256": "684965a9bbdfb0fffbfe0f636cf630e26d221c03638c416beba1271456d6ff69",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrder4096Row30": {
+      "sha256": "331f93dfd1ae25549ad80870015173a90e678c6def81349fde5e08ee66bf3c4c",
+      "imports": [
+        "HaslerTopCofactorTest"
+      ]
+    },
+    "HaslerOrderCases": {
+      "sha256": "74e3553047381b7eac60d631acc93f1754dc523dfadb3dade3937a1519ad94a7",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerOrderInequality": {
+      "sha256": "6bfec8caa821d36de581affc2e1ec7089feca5aceb5bdffb8dfc697ec07f82c7",
+      "imports": [
+        "HaslerLocalOrderShape",
+        "HaslerLayerGrowth",
+        "HaslerLayerRootNorm"
+      ]
+    },
+    "HaslerOrderInterface": {
+      "sha256": "c3380d514f28aaeb742a75a9f92905bec00ab511a6e35a8ff4bf50901e55b966",
+      "imports": [
+        "HaslerQuadraticGap"
+      ]
+    },
+    "HaslerPellGap": {
+      "sha256": "eb4983ef3e48361e897c8f4c12a20096bb5e7a267d3f0cc46a58d9143ca19193",
+      "imports": [
+        "HaslerNegativePell"
+      ]
+    },
+    "HaslerPeriodGap": {
+      "sha256": "d1f14dda407b632e6700c33f18ded68b83c784be36a17113ae6e327b6b35f718",
+      "imports": [
+        "HaslerJointPeriod"
+      ]
+    },
+    "HaslerPeriodicHeight": {
+      "sha256": "7a5d193ce8a23987535fa464753523e60559425c537b943c5bd5dec44ddb193e",
+      "imports": [
+        "HaslerResultantHeight"
+      ]
+    },
+    "HaslerPolynomialBound": {
+      "sha256": "d5922664e485be8d4b333312c7e924dc0ec412a50a7b022ab78949afe52b218c",
+      "imports": []
+    },
+    "HaslerPositiveNorm": {
+      "sha256": "daabaad1c36e75c625f3f78152f4c3312dfc911633955d69ae421412934f1657",
+      "imports": [
+        "HaslerEisensteinCube"
+      ]
+    },
+    "HaslerPowerDescent": {
+      "sha256": "65b162595e7763644a476c907b70dce1413bd0776c0ce15d113be2733f00c9b5",
+      "imports": [
+        "HaslerPredecessorSquare"
+      ]
+    },
+    "HaslerPowerExponents": {
+      "sha256": "bb68b87f671f6c5f119a250f0d905ed947f177e5a752046dee0e64df6b20e7b3",
+      "imports": [
+        "HaslerMergedLadder"
+      ]
+    },
+    "HaslerPowerOrderBound": {
+      "sha256": "2bdf72e55fc290f07860e53b576f00a33d55bd1623eb0adecd3cfaa602b525d4",
+      "imports": [
+        "HaslerPowerResidue"
+      ]
+    },
+    "HaslerPowerResidue": {
+      "sha256": "dcc328eb61e9b2d42c7a5f2a8857cab511a5ce5279f34317b89861196d04d168",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerPredecessorFamily": {
+      "sha256": "16ed634357f04aad6e026a4dcdffe620f9ed753489e6373f948640cc2c12f2d8",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerPredecessorSquare": {
+      "sha256": "8fc4772aca225955b5a1f87272154e9dd6cbe6459d9c498b4c46c722d069a305",
+      "imports": [
+        "HaslerQuadraticGap"
+      ]
+    },
+    "HaslerPrimeComplementFour": {
+      "sha256": "9f847eba4f7b80280be212f49de287cde0664c8f4326b3f1ca03fcd74fc1fa26",
+      "imports": [
+        "HaslerPrimeComplementStructure",
+        "HaslerFourResidualLayers"
+      ]
+    },
+    "HaslerPrimeComplementStructure": {
+      "sha256": "ef7195fc37c03412f88bdafeea4baef62bfe38af486ce61e17e7d3687fcb75a8",
+      "imports": [
+        "HaslerFermatComplementCount"
+      ]
+    },
+    "HaslerPrimeOrderSieve": {
+      "sha256": "23d542f11e2c4b0036a5083f64213b5879e4890827ea71ceb8c306b9f2f5e9a4",
+      "imports": [
+        "HaslerOddPartSieve"
+      ]
+    },
+    "HaslerPrimeResidue": {
+      "sha256": "2270a77f5d6840645d4b057bdf21e5e59d9adceba17da3cf824997ab9e276931",
+      "imports": [
+        "HaslerTerminalPrimePart"
+      ]
+    },
+    "HaslerPrimeSuccessorWindow": {
+      "sha256": "21556b94c0ba5dc4d08589467f6e96dc23d3b406ce4d73ca756e7d53d4897152",
+      "imports": [
+        "HaslerPrimeResidue",
+        "HaslerComplementAllIndices"
+      ]
+    },
+    "HaslerQuadraticCertificate": {
+      "sha256": "69eb27ae7a74fae15f4c001ed5fcff74197f84cbd843251b20dc9711b0d3f003",
+      "imports": [
+        "HaslerFermatOrderLayer"
+      ]
+    },
+    "HaslerQuadraticGap": {
+      "sha256": "3f04232be5c36cc81d6d40c05dfde63d2976c559bd1d3ec21b4ada71f76a844c",
+      "imports": []
+    },
+    "HaslerQuadraticIndependence": {
+      "sha256": "d72d57751ab6f8a8562a80def82787496200dd144a9e090398e2f9094d8a5d94",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerQuadraticLayer": {
+      "sha256": "3b6b5c4d80a161cc45cac6e89dad9c0a30cdb8591b6958eb894916768cb42bb9",
+      "imports": [
+        "HaslerFermatWindow"
+      ]
+    },
+    "HaslerQuadraticOrderGrowth": {
+      "sha256": "5703b7a04e342a53cb92d1f6a521bf7710d7410bb4d3ef5ae433226117942e58",
+      "imports": [
+        "HaslerDyadicRootWindow"
+      ]
+    },
+    "HaslerQuadraticSigns": {
+      "sha256": "b5457734c7fd3b9860c0f22a20eda25c4433a1e5fcf6d039430cef2c928bf723",
+      "imports": [
+        "HaslerQuadraticLayer"
+      ]
+    },
+    "HaslerQuarticNorm": {
+      "sha256": "41be5cbe0ecf7fb398c01bbcceb55b570f0cda088919b9ab286bd83657d8365f",
+      "imports": [
+        "HaslerNoncubeWitness",
+        "HaslerInternalSubgroup"
+      ]
+    },
+    "HaslerReciprocalAttachment": {
+      "sha256": "0d12f9c2c9470ddabebd2c472767164ddc0e7211824f15ca1bb9d8483f4a4308",
+      "imports": [
+        "HaslerLayerDescent"
+      ]
+    },
+    "HaslerReciprocalPair": {
+      "sha256": "bb25fe141dfef8c36bea18983388561751d979bbaf2e758a1b8f59982f585366",
+      "imports": [
+        "HaslerReciprocalAttachment",
+        "HaslerLayerDescent"
+      ]
+    },
+    "HaslerReducedIndexBound": {
+      "sha256": "f81482714b5404a3d9e49392ce89a131324d9a1495c68f92fb7d18254e417589",
+      "imports": [
+        "HaslerH1OddExtension"
+      ]
+    },
+    "HaslerRemainingH2": {
+      "sha256": "f1f8f5c03ebedb4d0e0b4f602e39012f5a1137327f1186d6e1887b6995bb4a9f",
+      "imports": [
+        "HaslerH2OrbitCompletion",
+        "HaslerMergedComplement"
+      ]
+    },
+    "HaslerResultantHeight": {
+      "sha256": "8bd42c09c79ab4c50646ace9e9b76288c9afada8e0eaeec4dada6c73d9403427",
+      "imports": [
+        "HaslerPolynomialBound"
+      ]
+    },
+    "HaslerRootCofactor": {
+      "sha256": "0a4e06f156f600f3effd4c4e5ea2d16f45c5827ac52b7d48e1986c5f9c8ec6c5",
+      "imports": [
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerRootSupport": {
+      "sha256": "49fb175c90d8b0fbedc93b7b2d49030f2fdcf79d1a1e5750087f7e34801fee31",
+      "imports": [
+        "HaslerRootCofactor"
+      ]
+    },
+    "HaslerScaledDivisors": {
+      "sha256": "d9a07f104e247bf12dfff37ec11f35c05b58e9902c5f140ab42bd02f17a6518a",
+      "imports": [
+        "HaslerGuardedDivisors"
+      ]
+    },
+    "HaslerSemiprimeTop": {
+      "sha256": "d671c3f05384bb4e78f00dbb581a5d2f07a9aee12cdc16e1530893979aeb0104",
+      "imports": [
+        "HaslerInternalTop"
+      ]
+    },
+    "HaslerShiftedFermat": {
+      "sha256": "e6fea6c63c60429ab44c524ab298649f2e0ff8cf387c16f3087292720ced7b57",
+      "imports": [
+        "HaslerAurifeuillean",
+        "HaslerAurifeuilleIndex"
+      ]
+    },
+    "HaslerSingleTop": {
+      "sha256": "ce98c5385115f273840dfc920a949af53c152d2520f207d4921614b8b1075e3b",
+      "imports": [
+        "HaslerPrimeSuccessorWindow"
+      ]
+    },
+    "HaslerSixCofactor": {
+      "sha256": "20cafea864179bc6bcdcae6051314bffadc6f78a38c09a859aa53ef6a0a9e6b5",
+      "imports": [
+        "HaslerCubicPowerShape"
+      ]
+    },
+    "HaslerSixFixedLayer": {
+      "sha256": "61a336739a14dbb2e1056df6a133c27d026dd809c2121a97b9b8c20bb1ea6a62",
+      "imports": [
+        "HaslerSixSquare"
+      ]
+    },
+    "HaslerSixPeriodCertificate": {
+      "sha256": "21f9c0bab1febf55f31c765b62b7ce8d7c082b8b7d54d5106c05355289b62817",
+      "imports": []
+    },
+    "HaslerSixSquare": {
+      "sha256": "ac94f639a6fd59715008e52e282689a8d05f09a2afc3608b5d4a352fe66c3d7d",
+      "imports": [
+        "HaslerSixCofactor"
+      ]
+    },
+    "HaslerSixteenthCharacter": {
+      "sha256": "fe43b3c8f96ac7739fb4e71de935e86511e51fda91dce22b35c2ff2dfb54eb90",
+      "imports": [
+        "HaslerOcticSupplement"
+      ]
+    },
+    "HaslerSixthFactor": {
+      "sha256": "382943f99008ed332d4772caec69ef904712a0f473e38fa8c71ad4f3543ea47b",
+      "imports": [
+        "HaslerSixFixedLayer",
+        "HaslerSixPeriodCertificate"
+      ]
+    },
+    "HaslerSparseAffine": {
+      "sha256": "804676be8503fd0d93be51610603365e1c844f173d583ad43e53c986e94a43bc",
+      "imports": [
+        "HaslerLayerRootNorm"
+      ]
+    },
+    "HaslerSparseDyadic": {
+      "sha256": "5458786797739579fd553eca313352e4b10c169d0e05ba0d9a04c1dffd8d8ae4",
+      "imports": [
+        "HaslerDyadicGrowth"
+      ]
+    },
+    "HaslerSparsePowerRoot": {
+      "sha256": "f358158e1699e523bf9814a0d6a6b44d148b6bfc5bd3266f71211573c17579e0",
+      "imports": [
+        "HaslerPowerResidue"
+      ]
+    },
+    "HaslerSparseSquare": {
+      "sha256": "f6049359070207a0758927638075054c03ccc22c55af2be9afcc313cb7ffcea2",
+      "imports": [
+        "HaslerRootSupport",
+        "HaslerPredecessorSquare"
+      ]
+    },
+    "HaslerSparseSuccessors": {
+      "sha256": "49077a7c7c43844ace24a1d4024d6125df652743c68cad84417fc046ec5bedf9",
+      "imports": [
+        "HaslerSparseAffine"
+      ]
+    },
+    "HaslerSquareClassCuts": {
+      "sha256": "0b1ea7566d744581763f8c7aa4b4ac15ede0df9529ab076fa0079efa2c94797e",
+      "imports": [
+        "HaslerFourSquareClasses",
+        "HaslerPellGap"
+      ]
+    },
+    "HaslerSquareClassFamily": {
+      "sha256": "7f2658f77d6348aad1dc6025c911e67536a4e2b11d3856dccba7fc38fc9bb79b",
+      "imports": [
+        "HaslerSquareClassGCD"
+      ]
+    },
+    "HaslerSquareClassGCD": {
+      "sha256": "6240237145712ffe65bbbf9a234c544719ec3c9f93967ca12128f80eae4fe76a",
+      "imports": [
+        "HaslerCriticalGCD"
+      ]
+    },
+    "HaslerSquareContinuation": {
+      "sha256": "d104846d088044e3c23f07a902a7fa32b3e199ad4d89ed2838d950ec68c6b1b2",
+      "imports": [
+        "HaslerSparseSquare"
+      ]
+    },
+    "HaslerSquareHalfGCD": {
+      "sha256": "528fa9175ede86995fd18fb2752da2a5ff13a4fec76b74d415ba0fede137f847",
+      "imports": [
+        "HaslerSquareContinuation"
+      ]
+    },
+    "HaslerSquarePrimeSeparation": {
+      "sha256": "9da3e758a32cfc2ffa462a90b378985c1e36b1c9c610a5e80a47eadc78540cb9",
+      "imports": [
+        "HaslerSquareHalfGCD",
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerSquareReciprocity": {
+      "sha256": "bc142a2060574ec92d67be4c1437ec904b2d8b9e44a426102a6a9ce0d0bcdaf3",
+      "imports": [
+        "HaslerSquarePrimeSeparation"
+      ]
+    },
+    "HaslerSquareStrip": {
+      "sha256": "f41cdabcc2c1c74616a9eb934da9e78a4bae661a43bd3b5ff25c4aae39ab6b19",
+      "imports": [
+        "HaslerOrderInterface",
+        "HaslerPredecessorSquare"
+      ]
+    },
+    "HaslerSquarefreeKernel": {
+      "sha256": "74d3bab37852f961a8847f508f1dd7b56f24f7dd8683340e61ad92517940e8dd",
+      "imports": [
+        "HaslerSquareClassGCD"
+      ]
+    },
+    "HaslerSuccessorGrowth": {
+      "sha256": "25bdb89276453b696038438b6a23a10c6d37eb594ff79507f6ee9ea5e274b8f9",
+      "imports": [
+        "HaslerSparseDyadic",
+        "HaslerSparseSuccessors",
+        "HaslerLocalOrderShape"
+      ]
+    },
+    "HaslerSuccessorObstruction": {
+      "sha256": "533af5ec90b73e275d82d36624cd22a25822c34fef517776c1dd11099128eca4",
+      "imports": [
+        "HaslerMergedLadder",
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerSuccessorReciprocity": {
+      "sha256": "21c1eec3a43dc098dd6601cb2e83d934cacdb0ffaf1c9f2d702c2c3bf828cf96",
+      "imports": [
+        "HaslerMergedLadder",
+        "HaslerOrderInterface"
+      ]
+    },
+    "HaslerTerminalBlock": {
+      "sha256": "a40b58517e35166d62f9cd60865cab636791d27af53dc8abde8bc2986f5d04a3",
+      "imports": [
+        "HaslerOddPartSieve"
+      ]
+    },
+    "HaslerTerminalOddFactor": {
+      "sha256": "18632f2df01d06301e69bdb86bd38503f7fb4ac97e1f39f89a07690b954404ec",
+      "imports": [
+        "HaslerTerminalBlock"
+      ]
+    },
+    "HaslerTerminalPrimePart": {
+      "sha256": "f9960b3eeb6601014ff5968235e977a69703c089cf2e4b260d1c1661597f4e8d",
+      "imports": [
+        "HaslerTerminalOddFactor",
+        "HaslerTerminalSuccessors"
+      ]
+    },
+    "HaslerTerminalSuccessors": {
+      "sha256": "5bb27ca38d1bbd376eb8ffc86ec5d16fe54cebfc0e012724dd83afd18f797b38",
+      "imports": [
+        "HaslerTerminalBlock",
+        "HaslerPrimeOrderSieve",
+        "HaslerCompleteAttachment",
+        "HaslerFermatSuccessorSieve"
+      ]
+    },
+    "HaslerTernaryLinear": {
+      "sha256": "b651e13c60466bde730869e22ff35cd1e455981ef2c6797a562f944784927bd1",
+      "imports": [
+        "HaslerFermatOrderLayer"
+      ]
+    },
+    "HaslerTopCofactorTest": {
+      "sha256": "07b62c67021130c9db8b32924b6a7d950b5b1486bb6ae81a3bbd4ce8991ccc39",
+      "imports": [
+        "HaslerTwelfthCore"
+      ]
+    },
+    "HaslerTopReplacement": {
+      "sha256": "25949cbdbbf90b9d4a966bc8551e0c0352cea24926969beae6e87e14ba6712bd",
+      "imports": [
+        "HaslerTopWitnessSize",
+        "HaslerLayerDescent",
+        "HaslerH1MersenneOrders"
+      ]
+    },
+    "HaslerTopWitnessSize": {
+      "sha256": "4ca1cffaac1d3681d5db360f0121bb78c933eaee464ba00a30a28e30f57cc7bd",
+      "imports": [
+        "HaslerTwoSuccessorWitness",
+        "HaslerSingleTop"
+      ]
+    },
+    "HaslerTowerCongruence": {
+      "sha256": "1ea564ab2bf8078f8658deb9c7d018bc97a98a0b5304b390ae1e06dd5d01bcb4",
+      "imports": [
+        "HaslerPrimeOrderSieve"
+      ]
+    },
+    "HaslerTwelfthCore": {
+      "sha256": "822cb114c9616bf4d245d819da6448ee3723f505d385c0fcf2f1df2116016abf",
+      "imports": [
+        "HaslerLayerEleven",
+        "HaslerFourLayers",
+        "HaslerFermatEleven"
+      ]
+    },
+    "HaslerTwoLayerSieve": {
+      "sha256": "0013ed544f3fc0715f691f3bff4dec709c01922e2b71b4df69d584273f58db41",
+      "imports": [
+        "HaslerFiniteSieveLimit"
+      ]
+    },
+    "HaslerTwoPeriods": {
+      "sha256": "5102cf9e84b59c249dc4143e89382d8771ed461d74474c3e5296fb6611a92c2c",
+      "imports": [
+        "HaslerChain"
+      ]
+    },
+    "HaslerTwoPeriodsParity": {
+      "sha256": "e6d6f5d2aeae7b978b060f45c5946d29b3caca8be622fb83618205dc3ee57fa8",
+      "imports": [
+        "HaslerTwoPeriods"
+      ]
+    },
+    "HaslerTwoPeriodsSmall": {
+      "sha256": "db9a95b1ce1e924aea8f461d56002c486e567ffa35eb580322360680349e4409",
+      "imports": [
+        "HaslerTwoPeriods"
+      ]
+    },
+    "HaslerTwoSuccessorGcd": {
+      "sha256": "b2d03c1bf44d72bc993bff903276d17dc2eef69bd667b2b9fccf7d594fe56fea",
+      "imports": [
+        "HaslerTwoSuccessorWitness"
+      ]
+    },
+    "HaslerTwoSuccessorRank": {
+      "sha256": "1fd8ddef0ddb3ecf0b6c2fda4891d0a4c1c46ec2ae06ef4442897fa18e841211",
+      "imports": [
+        "HaslerPrimeResidue"
+      ]
+    },
+    "HaslerTwoSuccessorWitness": {
+      "sha256": "7d8eea99ed1f66e7a57a65c09676dc2b95bdf8942cea60d980041395cff6d377",
+      "imports": [
+        "HaslerTwoSuccessorRank"
+      ]
+    },
+    "HaslerUnitCircle": {
+      "sha256": "dfa78d535fbb8ce47e02cd90356587077c039feecd9a4f4655cf22dee58a77d0",
+      "imports": []
+    },
+    "HaslerWholeRouting": {
+      "sha256": "cc28d777c0f5746544d71c0b83325d23b1409194212f4582fe6abd9334950481",
+      "imports": [
+        "HaslerWholeWitness"
+      ]
+    },
+    "HaslerWholeSuccessor": {
+      "sha256": "732c745752c1807354328e15f15cab9e1c2a58c06ecc64be1fd66846a1bbbe5a",
+      "imports": [
+        "HaslerFermatSubsetOrder",
+        "HaslerPeriodicHeight"
+      ]
+    },
+    "HaslerWholeWitness": {
+      "sha256": "38e09eaf475ae296bdd718a881d58722483ba50bce46093818ca9672b0969f13",
+      "imports": [
+        "HaslerFermatSubsetPeriod",
+        "HaslerLocalWitness"
+      ]
+    },
+    "HaslerWidthFour": {
+      "sha256": "60c9ff76ae1de5bbd01ff14d6f8cd3e3bdbedec97a21cea6c7ddcb1a9a9d42d0",
+      "imports": [
+        "HaslerQuadraticGap"
+      ]
+    }
+  }
+}

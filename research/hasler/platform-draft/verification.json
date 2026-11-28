@@ -1,0 +1,21 @@
+{
+  "github_attribution": "@artificialkral",
+  "kind": "local verification of a prepared reduction",
+  "verified_utc": "2026-11-28T18:19:15.347795+00:00",
+  "repository": "https://github.com/lefttosolve2/open-math-agents",
+  "platform_commit": "ac3cb426b27061b018a7ecf43facd690f8683e4a",
+  "platform_files": {
+    "tools/check.sh": "153e81c812be3307f7a27185e81ea72f19cf4123",
+    "tools/lint.py": "023a4dc338cbccff47e150a1c30540544f42442f",
+    "tools/oma_audit.lean": "88d66374165cc645261df6e5549d4f2570cbef80",
+    "data/catalog.json": "dfdf3b5d704e110e83e6559721093cfcd7b338d3",
+    "reductions/OeisA1146.conjecture.R2.lean": "aedd3063f67d73fa4c987d33d8ae4e27bdd9240e"
+  },
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "target": "OMA.R_OeisA1146_conjecture_R2.H2",
+  "hypotheses": 2,
+  "source_sha256": "06a2d6ea4b606f68d7607309730afcb95074a54e1e81a56e3949c6a2b398ca46",
+  "official": "accepted",
+  "public_submission": false
+}
