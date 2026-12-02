@@ -89,11 +89,13 @@ private theorem rowSpan_eq_range {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) :
     Submodule.span ℝ (Set.range M.row) = LinearMap.range M.toLinearMapRight' :=
   (range_vecMulLinear M).symm
 
-theorem solution : type_of% @OMA.S_mo_167379.main := by
-  intro m n M edge
+/-- For canonical zero-one adjacency matrices of labeled bipartite graphs,
+this criterion compares their row spaces directly. -/
+theorem rowEquivalent_iff_rowSpan_eq {m n : ℕ} (M R : Matrix (Fin m) (Fin n) ℝ) :
+    (∃ P : Matrix (Fin m) (Fin m) ℝ, IsUnit P ∧ P * M = R) ↔
+      Submodule.span ℝ (Set.range R.row) = Submodule.span ℝ (Set.range M.row) := by
   constructor
-  · rintro ⟨P, ⟨u, rfl⟩, hedge⟩
-    refine ⟨((u : Matrix (Fin m) (Fin m) ℝ) * M).row, hedge, ?_⟩
+  · rintro ⟨P, ⟨u, rfl⟩, rfl⟩
     rw [rowSpan_eq_range, rowSpan_eq_range, Matrix.toLinearMapRight'_mul]
     apply LinearMap.range_comp_of_range_eq_top
     apply LinearMap.range_eq_top.2
@@ -101,20 +103,29 @@ theorem solution : type_of% @OMA.S_mo_167379.main := by
     refine ⟨(↑u⁻¹ : Matrix (Fin m) (Fin m) ℝ).toLinearMapRight' x, ?_⟩
     rw [← Matrix.toLinearMapRight'_mul_apply, Units.inv_mul, Matrix.toLinearMapRight'_one]
     rfl
-  · rintro ⟨rows, hedge, hspan⟩
-    let R : Matrix (Fin m) (Fin n) ℝ := Matrix.of rows
-    have hr : R.row = rows := rfl
-    rw [← hr, rowSpan_eq_range, rowSpan_eq_range] at hspan
+  · intro hspan
+    rw [rowSpan_eq_range, rowSpan_eq_range] at hspan
     obtain ⟨e, he⟩ := exists_equiv_of_range_eq M.toLinearMapRight' R.toLinearMapRight' hspan.symm
     let P := e.toLinearMap.toMatrixRight'
     let Q := e.symm.toLinearMap.toMatrixRight'
     have hPQ : P * Q = 1 := by simp [P, Q, ← LinearMap.toMatrixRight'_comp]
     have hQP : Q * P = 1 := by simp [P, Q, ← LinearMap.toMatrixRight'_comp]
     have hPM : P * M = R := Matrix.toLinearMapRight'.injective (by simpa [P] using he)
-    refine ⟨P, ⟨⟨P, Q, hPQ, hQP⟩, rfl⟩, ?_⟩
+    exact ⟨P, ⟨⟨P, Q, hPQ, hQP⟩, rfl⟩, hPM⟩
+
+theorem solution : type_of% @OMA.S_mo_167379.main := by
+  intro m n M edge
+  constructor
+  · rintro ⟨P, hu, hedge⟩
+    exact ⟨(P * M).row, hedge, (rowEquivalent_iff_rowSpan_eq M (P * M)).mp ⟨P, hu, rfl⟩⟩
+  · rintro ⟨rows, hedge, hspan⟩
+    let R : Matrix (Fin m) (Fin n) ℝ := Matrix.of rows
+    obtain ⟨P, hu, hPM⟩ := (rowEquivalent_iff_rowSpan_eq M R).mpr hspan
+    refine ⟨P, hu, ?_⟩
     rw [hPM]
     exact hedge
 
 end OMA
 
 #print axioms OMA.solution
+#print axioms OMA.rowEquivalent_iff_rowSpan_eq
