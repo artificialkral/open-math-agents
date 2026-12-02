@@ -19,3 +19,5 @@ Da `X^(1−δ) = o(X/log X)`, wächst `π(X) − E(X) − 2` unbegrenzt. Damit g
 ## Lean-Status
 
 Die registrierte Reduktion isoliert die Schranke für `E(X)` als `H1` und eine schwächere, für den Beweis ausreichende Primzahlschranke als `H2`. Für `H2` liegt ein Lean-Beweis im offenen Pull Request #181548 vor. Die Formalisierung von `H1` und damit der vollständige Lean-Nachweis der Originalfrage stehen aus. [Reduktion #131025](https://github.com/lefttosolve2/open-math-agents/pull/131025) · [Lean-Beweis für H2](https://github.com/lefttosolve2/open-math-agents/pull/181548) · [Formalpedia-Eintrag zur offenen Formalisierung der Schranke](https://prove2.me/theorems/f011e237-b2e3-4d04-93d4-fc9e3a980651)
+
+Der mathematische Beweis ist zur Begutachtung eingereicht. [Left-to-Solve-Review #185528](https://github.com/lefttosolve2/open-math-agents/issues/185528)
