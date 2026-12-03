@@ -1,0 +1,29 @@
+# Counting outward-directed increasing trees
+
+Trevor J. Richards asks for the number of rooted trees whose edges point away from the root, together with a vertex order that increases along each edge. Label vertices by their order, from \(1\) through \(n\), so the root is \(1\). This counts the pairs up to an isomorphism preserving the root and the order. The phrase “degree at most two” gives two different counts according to whether degree means the number of children or the total number of incident edges. [Original question](https://mathoverflow.net/questions/196734), [registered Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/f26af433410f9a9e205ad136da6df1c4bac1ce53/statements/mo-196734.lean)
+
+## At most two children
+
+The answer is the Euler zigzag number \(E_n\), as Richard Stanley notes. Let \(a_n\) count the increasing rooted trees with at most two children per vertex and no order on siblings, with \(a_0=a_1=1\) and the empty tree used for an absent subtree. To construct a tree on \(n+1\) labels, take label \(1\) as root. If its two potentially empty subtrees are temporarily ordered, choose \(k\) of the \(n\) remaining labels for the first subtree. The number of choices is \(\binom nk a_k a_{n-k}\). Order-preserving relabeling identifies the subtrees with those counted on consecutive labels. For \(n\ge1\) at least one subtree is nonempty. The two ordered subtrees are distinct because their label sets are disjoint, so forgetting their order divides the count by two. This yields
+\[
+2a_{n+1}=\sum_{k=0}^n\binom nk a_k a_{n-k}\qquad(n\ge1).
+\]
+The recurrence and initial values are exactly the registered definition of the Euler zigzag numbers. [Stanley’s MathOverflow answer](https://mathoverflow.net/a/226439), [Stanley, *A Survey of Alternating Permutations*, Theorem 3.2](https://math.mit.edu/~rstan/papers/altperm.pdf#page=8), [Kuznetsov, Pak and Postnikov, §2](https://www.math.ucla.edu/~pak/papers/IncreasingTrees.pdf#page=2)
+
+## Total degree at most two
+
+The underlying finite tree is a path. Removing the root leaves at most two branches, and the placement of vertices on each branch is determined by increasing labels. For \(n\ge2\), distinguish the branch containing label \(2\). Choose, independently for each of the labels \(3,\ldots,n\), whether it belongs to that branch. Put the remaining labels on the other branch, which may be empty. Sorting each branch away from the root reconstructs the path, and its branch containing \(2\) recovers the choice. Thus there are \(2^{n-2}\) pairs, with one pair when \(n=1\). For \(n=4\) this gives \(4\) paths and the two-child interpretation gives \(5\) trees. The extra tree has edges \(1\to2,\ 2\to3,\ 2\to4\).
+
+The Lean model represents a tree by the parent of each nonroot vertex. Parent labels decrease along ancestry, so every vertex connects to the root. An undirected cycle would give its largest vertex two parents, so the resulting graph is acyclic. The root can have two children and every other vertex can have one. For a tree with \(n\ge2\) vertices there are \(n+1\) child slots, of which \(n-1\) are used. The root already has at least one child because label \(2\) must attach to label \(1\). Thus the two available slots belong to two distinct vertices. Each gives one valid attachment of a new largest label, and removing that label reverses the construction. This is the doubling recurrence used in the formal proof.
+
+If the vertex names are fixed independently of the increasing order and the root name is prescribed, each count is multiplied by \((n-1)!\). For each order-labeled tree there are exactly that many bijections of its labels onto the prescribed names taking \(1\) to the root. The alternate statement in PR #171751 encodes the total-degree interpretation with those independent names. [Alternate statement and proof PR](https://github.com/lefttosolve2/open-math-agents/pull/171751)
+
+## General directed graphs
+
+For a fixed finite directed acyclic graph, its consistent orders are the linear extensions of its reachability order. Counting these is \(\#\mathrm P\)-complete by Brightwell and Winkler. The same counting hardness holds for connected directed acyclic graphs with a distinguished source that reaches every vertex. Add a new source with an edge to every vertex. The source must come first, and removing it gives a bijection of consistent orders with those of the original graph. [Brightwell and Winkler, *Counting linear extensions*](https://doi.org/10.1007/BF00383444)
+
+## Lean verification
+
+The child-count proof by Doğa Özden and Claude from [PR #131107](https://github.com/lefttosolve2/open-math-agents/pull/131107) was checked against `type_of% @OMA.S_mo_196734.main`. The [exact PR source](https://github.com/lefttosolve2/open-math-agents/blob/818b21c741c37bec464741bc9d9fa18ba090e1dc/proofs/mo-196734.lean) has proof blob `dc684878166f2aa1bca2f3efea969b697a55201f`, and the imported registry statement has blob `00669399fe5a16d5566d196da76729a14a2206e0`. The [independent total-degree proof](mo-196734-total-degree.lean) checks both the one-vertex case and the formula for every size `k + 2`.
+
+Both runs used Lean `4.33.1` with Mathlib `0df444a360eaa60ab8c11dca51a86af692955474` and exited `0`. `#print axioms` printed only `propext`, `Classical.choice` and `Quot.sound` for each checked theorem. For the child-count replay, stage `statements/mo-196734.lean` as `OMAStatements/S_mo_196734.lean` in the pinned Formal Conjectures checkout and build that module. Append `#print axioms OMA.solution` to the exact PR proof. The total-degree proof imports Mathlib modules directly. Run `lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false <proof-file>` separately on both files. The existing child-count PR and literature review still await a platform decision. [Left to Solve review #186016](https://github.com/lefttosolve2/open-math-agents/issues/186016)
